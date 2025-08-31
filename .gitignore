@@ -1,0 +1,61 @@
+# Build
+/build/
+/public/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.so
+*.a
+*.exe
+*.out
+*.log
+
+# Executable
+/genealogy
+
+# IDE
+.vscode/
+
+# Node/Vue frontend
+node_modules
+dist
+dist-ssr
+coverage
+*.local
+logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+/cypress/videos/
+/cypress/screenshots/
+*.tsbuildinfo
+.idea/
+*.swp
+*.swo
+*.user
+*.workspace
+
+# Install/uninstall scripts
+cmake_uninstall.cmake
+cmake_uninstall.cmake.in
+
+# macOS/Windows
+install_manifest.txt
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Data
+sqlite3.db
+
+# Misc
+*.bak
+*~
+.DS_Store
